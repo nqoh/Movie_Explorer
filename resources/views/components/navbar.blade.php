@@ -9,17 +9,26 @@
   
         <!-- Search (Center) -->
         
-        <div class="hidden md:flex flex-1 justify-center pl-6 ">
-          <form action="{{ route('home') }}" method="GET" class="w-full max-w-md">
-          <input
-            type="text"
-            name="search"
-            value="{{ request('search') }}"
-            placeholder="Search movies..."
-            class="lg:w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500"
-          />
+        <div class="hidden md:flex flex-1 justify-center pl-6">
+          <form action="{{ route('home') }}" method="GET" class="w-full max-w-md relative">
+      
+              <input
+                  type="text"
+                  name="search"
+                  value="{{ request('search') }}"
+                  placeholder="Search movies..."
+                  class="w-full pl-10 pr-4 py-2 rounded bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:border-blue-500"
+              />
+      
+              <button
+                  type="submit"
+                  class="absolute  right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-white"
+              >
+                  🔍
+              </button>
+      
           </form>
-        </div>
+      </div>
   
         <!-- Desktop Menu -->
         <div class="hidden md:flex space-x-6 flex items-center">

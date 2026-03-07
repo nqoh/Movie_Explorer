@@ -1,7 +1,7 @@
 <!-- Movie Card -->
-<div id="movie-{{ $movie['id'] }}" class="bg-white shadow rounded overflow-hidden hover:shadow-lg transition-shadow duration-300">
+<div id="movie-{{ $movie['id'] }}" class="bg-white shadow rounded overflow-hidden transform hover:-translate-y-2 hover:shadow-xl transition duration-300">
     
-    <img src="https://image.tmdb.org/t/p/w500/{{ $movie['poster_path'] }}" class="w-full h-80 object-cover rounded-t">
+    <img src="https://image.tmdb.org/t/p/w500/{{ $movie['poster_path'] }}" class="w-full h-80 object-cover rounded-t hover:scale-110 transition duration-500">
     
     <div class="p-4 flex flex-col">
         <h2 class="font-bold text-lg mb-2">{{ $movie['title'] }}</h2>

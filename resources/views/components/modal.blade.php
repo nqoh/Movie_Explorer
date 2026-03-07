@@ -1,6 +1,6 @@
 <div id="movieModal" 
 onclick="overlayClose(event)"
-class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-60 p-4 ">
+class="fixed  inset-0 bg-black bg-opacity-50 hidden items-center justify-center  z-50  p-4 ">
 
     <div class="bg-white rounded-lg max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 relative mt-16">
 
@@ -9,7 +9,7 @@ class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z
         ✕
         </button>
 
-        <img id="modalPoster" class="w-full rounded mb-4 h-96  w-64">
+        <img id="modalPoster" class="w-full rounded mb-4 h-96  w-64 object-cover mx-auto">
 
         <div class="flex justify-between items-center">
            <h2 id="modalTitle" class="text-xl font-bold mb-2"></h2>
